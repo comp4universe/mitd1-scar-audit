@@ -1,0 +1,27 @@
+[M::mm_idx_gen::0.133*0.30] collected minimizers
+[M::mm_idx_gen::0.205*0.29] sorted minimizers
+[M::main::0.205*0.29] loaded/built the index for 1 target sequence(s)
+[M::mm_mapopt_update::0.205*0.29] mid_occ = 1000
+[M::mm_idx_stat] kmer size: 21; skip: 11; is_hpc: 0; #seq: 1
+[M::mm_idx_stat::0.208*0.30] distinct minimizers: 134540 (99.02% are singletons); average occurrences: 1.040; average spacing: 5.983; total length: 836897
+[M::worker_pipeline::7.093*0.49] mapped 333334 sequences
+[M::worker_pipeline::11.986*0.53] mapped 333334 sequences
+[M::worker_pipeline::17.900*0.53] mapped 333334 sequences
+[M::worker_pipeline::20.992*0.56] mapped 333334 sequences
+[M::worker_pipeline::26.414*0.55] mapped 333334 sequences
+[M::worker_pipeline::30.992*0.57] mapped 333334 sequences
+[M::worker_pipeline::35.704*0.57] mapped 333334 sequences
+[M::worker_pipeline::40.295*0.57] mapped 333334 sequences
+[M::worker_pipeline::44.703*0.58] mapped 333334 sequences
+[M::worker_pipeline::48.498*0.58] mapped 333334 sequences
+[M::worker_pipeline::53.591*0.58] mapped 333334 sequences
+[M::worker_pipeline::58.484*0.58] mapped 333334 sequences
+[M::worker_pipeline::63.095*0.59] mapped 333334 sequences
+[M::worker_pipeline::65.613*0.60] mapped 333334 sequences
+[M::worker_pipeline::69.988*0.60] mapped 333334 sequences
+[M::worker_pipeline::74.098*0.60] mapped 333334 sequences
+[M::worker_pipeline::78.496*0.60] mapped 333334 sequences
+[M::worker_pipeline::81.199*0.61] mapped 333322 sequences
+[M::main] Version: 2.28-r1209
+[M::main] CMD: phase0/tools/minimap2-2.28_x64-linux/minimap2 -x sr -t 4 --secondary=no phase0/data/mycoplasma_hyorhinis_CP003914.fa phase1/data/P5_1.fq.gz
+[M::main] Real time: 81.290 sec; CPU: 49.157 sec; Peak RSS: 0.300 GB

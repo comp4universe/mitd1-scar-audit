@@ -1,0 +1,348 @@
+quantity	reported	rerun	abs_diff	match_within_rounding	source
+T24 BLANK scar rate/M	31.01	31.0143	0.0043	Y	phase0 t24_aggregate.json
+T24 BLANK control rate/M	36.15	36.1504	0.000426	Y	phase0 t24_aggregate.json
+T24 BLANK scar-control excess/M	-5.14	-5.13613	0.00387	Y	phase0 t24_aggregate.json
+T24 NC scar rate/M	51.10	51.0968	0.00317	Y	phase0 t24_aggregate.json
+T24 NC control rate/M	40.40	40.4021	0.00214	Y	phase0 t24_aggregate.json
+T24 NC scar-control excess/M	10.69	10.6947	0.00469	Y	phase0 t24_aggregate.json
+T24 MITD1si1 scar rate/M	20.73	20.7289	0.0011	Y	phase0 t24_aggregate.json
+T24 MITD1si1 control rate/M	37.71	37.7068	0.00315	Y	phase0 t24_aggregate.json
+T24 MITD1si1 scar-control excess/M	-16.98	-16.978	0.00205	Y	phase0 t24_aggregate.json
+T24 MITD1si2 scar rate/M	20.37	20.368	0.002	Y	phase0 t24_aggregate.json
+T24 MITD1si2 control rate/M	36.19	36.1878	0.00219	Y	phase0 t24_aggregate.json
+T24 MITD1si2 scar-control excess/M	-15.82	-15.8198	0.000194	Y	phase0 t24_aggregate.json
+T24 MITD1si3 scar rate/M	16.40	16.4036	0.00362	Y	phase0 t24_aggregate.json
+T24 MITD1si3 control rate/M	33.60	33.5978	0.00222	Y	phase0 t24_aggregate.json
+T24 MITD1si3 scar-control excess/M	-17.19	-17.1942	0.00416	Y	phase0 t24_aggregate.json
+T24 BLANK scar RR vs NC	0.607	0.606971	2.89e-05	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK scar RR vs NC CI lo	0.498	0.497748	0.000252	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK scar RR vs NC CI hi	0.740	0.740161	0.000161	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK control RR vs NC	0.895	0.894765	0.000235	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK control RR vs NC CI lo	0.733	0.732898	0.000102	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK control RR vs NC CI hi	1.092	1.09238	0.000382	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK other RR vs NC	0.960	0.960155	0.000155	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK other RR vs NC CI lo	0.860	0.859752	0.000248	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK other RR vs NC CI hi	1.072	1.07228	0.000284	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK MITD1expr RR vs NC	0.687	0.687357	0.000357	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK MITD1expr RR vs NC CI lo	0.551	0.551133	0.000133	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 BLANK MITD1expr RR vs NC CI hi	0.857	0.857252	0.000252	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 scar RR vs NC	0.406	0.405679	0.000321	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 scar RR vs NC CI lo	0.323	0.323332	0.000332	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 scar RR vs NC CI hi	0.509	0.508997	3.15e-06	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 control RR vs NC	0.933	0.933288	0.000288	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 control RR vs NC CI lo	0.766	0.766147	0.000147	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 control RR vs NC CI hi	1.137	1.13689	0.000107	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 other RR vs NC	0.888	0.888124	0.000124	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 other RR vs NC CI lo	0.793	0.793473	0.000473	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 other RR vs NC CI hi	0.994	0.994065	6.55e-05	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 MITD1expr RR vs NC	0.279	0.2789	9.96e-05	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 MITD1expr RR vs NC CI lo	0.206	0.206257	0.000257	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si1 MITD1expr RR vs NC CI hi	0.377	0.377129	0.000129	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 scar RR vs NC	0.399	0.398616	0.000384	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 scar RR vs NC CI lo	0.317	0.317208	0.000208	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 scar RR vs NC CI hi	0.501	0.500916	8.4e-05	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 control RR vs NC	0.896	0.89569	0.00031	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 control RR vs NC CI lo	0.734	0.733655	0.000345	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 control RR vs NC CI hi	1.094	1.09351	0.000488	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 other RR vs NC	0.966	0.965814	0.000186	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 other RR vs NC CI lo	0.865	0.864936	6.38e-05	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 other RR vs NC CI hi	1.078	1.07846	0.000457	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 MITD1expr RR vs NC	0.155	0.155203	0.000203	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 MITD1expr RR vs NC CI lo	0.106	0.105646	0.000354	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si2 MITD1expr RR vs NC CI hi	0.228	0.228008	8.22e-06	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 scar RR vs NC	0.321	0.32103	3.01e-05	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 scar RR vs NC CI lo	0.251	0.250687	0.000313	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 scar RR vs NC CI hi	0.411	0.411112	0.000112	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 control RR vs NC	0.832	0.831584	0.000416	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 control RR vs NC CI lo	0.678	0.678439	0.000439	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 control RR vs NC CI hi	1.019	1.0193	0.000298	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 other RR vs NC	0.877	0.876661	0.000339	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 other RR vs NC CI lo	0.783	0.782901	9.89e-05	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 other RR vs NC CI hi	0.982	0.981649	0.000351	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 MITD1expr RR vs NC	0.326	0.32574	0.00026	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 MITD1expr RR vs NC CI lo	0.245	0.24511	0.00011	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 MITD1si3 MITD1expr RR vs NC CI hi	0.433	0.432893	0.000107	Y	phase0 t24_aggregate.json ratios_vs_NC
+T24 pooled KD scar RR vs NC	0.375	0.375115	0.000115	Y	phase0 t24_aggregate.json / PHASE0_REPORT
+T24 pooled KD scar RR CI lo	0.317	0.317231	0.000231	Y	phase0 t24_aggregate.json
+T24 pooled KD scar RR CI hi	0.444	0.44356	0.00044	Y	phase0 t24_aggregate.json
+T24 pooled KD control RR vs NC	0.887	0.886869	0.000131	Y	phase0 t24_aggregate.json / PHASE0_REPORT
+T24 pooled KD control RR CI lo	0.755	0.755053	5.25e-05	Y	phase0 t24_aggregate.json
+T24 pooled KD control RR CI hi	1.042	1.0417	0.000301	Y	phase0 t24_aggregate.json
+T24 pooled KD other RR vs NC	0.910	0.910181	0.000181	Y	phase0 t24_aggregate.json / PHASE0_REPORT
+T24 pooled KD other RR CI lo	0.832	0.83152	0.00048	Y	phase0 t24_aggregate.json
+T24 pooled KD other RR CI hi	0.996	0.996283	0.000283	Y	phase0 t24_aggregate.json
+T24 pooled KD both RR vs NC	0.631	0.631473	0.000473	Y	phase0 t24_aggregate.json / PHASE0_REPORT
+T24 pooled KD both RR CI lo	0.481	0.480868	0.000132	Y	phase0 t24_aggregate.json
+T24 pooled KD both RR CI hi	0.829	0.829247	0.000247	Y	phase0 t24_aggregate.json
+T24 pooled KD MITD1expr RR vs NC	0.253	0.253309	0.000309	Y	phase0 t24_aggregate.json / PHASE0_REPORT
+T24 pooled KD MITD1expr RR CI lo	0.204	0.204394	0.000394	Y	phase0 t24_aggregate.json
+T24 pooled KD MITD1expr RR CI hi	0.314	0.313931	6.95e-05	Y	phase0 t24_aggregate.json
+T24 NC scar RR vs BLANK	1.648	1.64752	0.000475	Y	phase0 t24_aggregate.json ratios_vs_BLANK
+T24 MITD1si1 scar RR vs BLANK	0.668	0.668366	0.000366	Y	phase0 t24_aggregate.json ratios_vs_BLANK
+T24 MITD1si2 scar RR vs BLANK	0.657	0.656729	0.000271	Y	phase0 t24_aggregate.json ratios_vs_BLANK
+T24 MITD1si3 scar RR vs BLANK	0.529	0.528905	9.49e-05	Y	phase0 t24_aggregate.json ratios_vs_BLANK
+T24 pooled KD scar rate/M	19.17	19.1672	0.00282	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+T24 pooled KD control rate/M	35.83	35.8314	0.00143	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+T24 pooled KD excess/M	-16.66	-16.6642	0.00425	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+T24 DiD excess/M	-27.36	-27.3589	0.00107	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+T24 widened scar CI lo alpha=0.02	0.261	0.261372	0.000372	Y	preprint/final main.tex
+T24 widened scar CI hi alpha=0.02	0.538	0.538356	0.000356	Y	preprint/final main.tex
+T24 widened scar CI lo alpha=0.05	0.220	0.220113	0.000113	Y	preprint/final main.tex
+T24 widened scar CI hi alpha=0.05	0.639	0.639269	0.000269	Y	preprint/final main.tex
+T24 widened scar CI hi alpha=0.05 (STAT_VERIF printing)	0.640	0.639269	0.000731	N	preprint/final STATISTICAL_VERIFICATION.md sec.6
+T24 pooled scar counting SE	0.086	0.0855125	0.000487	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+T24 pooled scar counting SE (4dp)	0.0855	0.0855125	1.25e-05	Y	preprint/final STATISTICAL_VERIFICATION.md sec.8
+T24 mycoplasma mean/M (from reported integers)	356.6	356.6	0	Y	phase0 PHASE0_REPORT / STAT_VERIF sec.1
+786-O P1 scar rate/M	7.89	7.89335	0.00335	Y	phase1 per_sample_unblinded.tsv
+786-O P1 control rate/M	34.99	34.9867	0.00327	Y	phase1 per_sample_unblinded.tsv
+786-O P2 scar rate/M	7.27	7.27364	0.00364	Y	phase1 per_sample_unblinded.tsv
+786-O P2 control rate/M	26.85	26.8483	0.0017	Y	phase1 per_sample_unblinded.tsv
+786-O P3 scar rate/M	7.02	7.02346	0.00346	Y	phase1 per_sample_unblinded.tsv
+786-O P3 control rate/M	28.73	28.7323	0.00233	Y	phase1 per_sample_unblinded.tsv
+786-O P4 scar rate/M	7.27	7.27403	0.00403	Y	phase1 per_sample_unblinded.tsv
+786-O P4 control rate/M	28.67	28.6683	0.00175	Y	phase1 per_sample_unblinded.tsv
+786-O P5 scar rate/M	7.72	7.71675	0.00325	Y	phase1 per_sample_unblinded.tsv
+786-O P5 control rate/M	33.22	33.2249	0.00491	Y	phase1 per_sample_unblinded.tsv
+786-O P6 scar rate/M	7.6	7.60386	0.00386	Y	phase1 per_sample_unblinded.tsv
+786-O P6 control rate/M	28.38	28.3806	0.000586	Y	phase1 per_sample_unblinded.tsv
+786-O pooled scar events (recount)	419	419	0	Y	phase1 P*_primary_events.tsv recount / STAT_VERIF sec.8
+786-O pooled control events (recount)	1692	1692	0	Y	phase1 P*_primary_events.tsv recount / STAT_VERIF sec.8
+786-O RCN1 pooled scar events	57	57	0	Y	phase1 model_blinded/report.md
+786-O scar del_len median nt	16	16	0	Y	preprint/final STATISTICAL_VERIFICATION.md
+786-O control del_len median nt	241	241	0	Y	preprint/final STATISTICAL_VERIFICATION.md
+786-O scar_primary RR	1.022	1.02168	0.00032	Y	phase1 model_blinded/results.json
+786-O scar_primary F-CI lo	0.772	0.771909	9.11e-05	Y	phase1 model_blinded/results.json
+786-O scar_primary F-CI hi	1.353	1.35254	0.000464	Y	phase1 model_blinded/results.json
+786-O scar_primary chi2-CI lo	0.844	0.843513	0.000487	Y	phase1 model_blinded/results.json
+786-O scar_primary chi2-CI hi	1.238	1.23766	0.000339	Y	phase1 model_blinded/results.json
+786-O scar_primary p_LRT_F	0.837	0.837033	3.27e-05	Y	phase1 model_blinded/results.json
+786-O control_specificity RR	1.155	1.15539	0.000387	Y	phase1 model_blinded/results.json
+786-O control_specificity F-CI lo	0.941	0.940923	7.72e-05	Y	phase1 model_blinded/results.json
+786-O control_specificity F-CI hi	1.419	1.41904	4.24e-05	Y	phase1 model_blinded/results.json
+786-O control_specificity chi2-CI lo	1.024	1.02384	0.000157	Y	phase1 model_blinded/results.json
+786-O control_specificity chi2-CI hi	1.304	1.30406	6.45e-05	Y	phase1 model_blinded/results.json
+786-O control_specificity p_LRT_F	0.090	0.0899227	7.73e-05	Y	phase1 model_blinded/results.json
+786-O both_descriptive RR	1.171	1.17139	0.000393	Y	phase1 model_blinded/results.json
+786-O both_descriptive F-CI lo	0.736	0.735679	0.000321	Y	phase1 model_blinded/results.json
+786-O both_descriptive F-CI hi	1.865	1.86503	3.01e-05	Y	phase1 model_blinded/results.json
+786-O both_descriptive chi2-CI lo	0.891	0.890664	0.000336	Y	phase1 model_blinded/results.json
+786-O both_descriptive chi2-CI hi	1.541	1.54073	0.000273	Y	phase1 model_blinded/results.json
+786-O both_descriptive p_LRT_F	0.280	0.280429	0.000429	Y	phase1 model_blinded/results.json
+786-O other_descriptive RR	1.057	1.05686	0.000142	Y	phase1 model_blinded/results.json
+786-O other_descriptive F-CI lo	0.967	0.966603	0.000397	Y	phase1 model_blinded/results.json
+786-O other_descriptive F-CI hi	1.156	1.15557	0.000431	Y	phase1 model_blinded/results.json
+786-O other_descriptive chi2-CI lo	1.000	0.999817	0.000183	Y	phase1 model_blinded/results.json
+786-O other_descriptive chi2-CI hi	1.117	1.11718	0.000181	Y	phase1 model_blinded/results.json
+786-O other_descriptive p_LRT_F	0.122	0.122363	0.000363	Y	phase1 model_blinded/results.json
+786-O scar_unique_sites RR	0.950	0.95008	7.99e-05	Y	phase1 model_blinded/results.json
+786-O scar_unique_sites F-CI lo	0.651	0.650928	7.18e-05	Y	phase1 model_blinded/results.json
+786-O scar_unique_sites F-CI hi	1.386	1.386	3.37e-06	Y	phase1 model_blinded/results.json
+786-O scar_unique_sites chi2-CI lo	0.740	0.739471	0.000529	N	phase1 model_blinded/results.json
+786-O scar_unique_sites chi2-CI hi	1.220	1.22005	5.18e-05	Y	phase1 model_blinded/results.json
+786-O scar_unique_sites p_LRT_F	0.709	0.708588	0.000412	Y	phase1 model_blinded/results.json
+786-O control_unique_sites RR	1.024	1.02389	0.000114	Y	phase1 model_blinded/results.json
+786-O control_unique_sites F-CI lo	0.676	0.676612	0.000612	N	phase1 model_blinded/results.json
+786-O control_unique_sites F-CI hi	1.550	1.54959	0.000411	Y	phase1 model_blinded/results.json
+786-O control_unique_sites chi2-CI lo	0.803	0.803433	0.000433	Y	phase1 model_blinded/results.json
+786-O control_unique_sites chi2-CI hi	1.305	1.30495	4.94e-05	Y	phase1 model_blinded/results.json
+786-O control_unique_sites p_LRT_F	0.832	0.832486	0.000486	Y	phase1 model_blinded/results.json
+786-O mitd1_qc RR	0.278	0.278238	0.000238	Y	phase1 model_blinded/results.json
+786-O mitd1_qc F-CI lo	0.219	0.219039	3.94e-05	Y	phase1 model_blinded/results.json
+786-O mitd1_qc F-CI hi	0.352	0.352259	0.000259	Y	phase1 model_blinded/results.json
+786-O mitd1_qc chi2-CI lo	0.238	0.237764	0.000236	Y	phase1 model_blinded/results.json
+786-O mitd1_qc chi2-CI hi	0.324	0.324143	0.000143	Y	phase1 model_blinded/results.json
+786-O mitd1_qc p_LRT_F	0.007	0.00680086	0.000199	Y	phase1 model_blinded/results.json
+786-O scar_del>=20 RR	0.903	0.903472	0.000472	Y	phase1 model_blinded/results.json
+786-O scar_del>=20 F-CI lo	0.582	0.582231	0.000231	Y	phase1 model_blinded/results.json
+786-O scar_del>=20 F-CI hi	1.400	1.40035	0.000345	Y	phase1 model_blinded/results.json
+786-O scar_del>=20 chi2-CI lo	0.685	0.684539	0.000461	Y	phase1 model_blinded/results.json
+786-O scar_del>=20 chi2-CI hi	1.191	1.19103	2.59e-05	Y	phase1 model_blinded/results.json
+786-O scar_del>=20 p_LRT_F	0.511	0.510879	0.000121	Y	phase1 model_blinded/results.json
+786-O scar_del>=50 RR	0.998	0.997584	0.000416	Y	phase1 model_blinded/results.json
+786-O scar_del>=50 F-CI lo	0.534	0.534334	0.000334	Y	phase1 model_blinded/results.json
+786-O scar_del>=50 F-CI hi	1.861	1.86094	6.06e-05	Y	phase1 model_blinded/results.json
+786-O scar_del>=50 chi2-CI lo	0.693	0.693277	0.000277	Y	phase1 model_blinded/results.json
+786-O scar_del>=50 chi2-CI hi	1.435	1.43468	0.000316	Y	phase1 model_blinded/results.json
+786-O scar_del>=50 p_LRT_F	0.988	0.988314	0.000314	Y	phase1 model_blinded/results.json
+786-O scar_excluding_RCN1 RR	1.102	1.10198	1.78e-05	Y	phase1 model_blinded/results.json
+786-O scar_excluding_RCN1 F-CI lo	0.817	0.816902	9.76e-05	Y	phase1 model_blinded/results.json
+786-O scar_excluding_RCN1 F-CI hi	1.488	1.48771	0.000291	Y	phase1 model_blinded/results.json
+786-O scar_excluding_RCN1 chi2-CI lo	0.897	0.896695	0.000305	Y	phase1 model_blinded/results.json
+786-O scar_excluding_RCN1 chi2-CI hi	1.355	1.35522	0.000224	Y	phase1 model_blinded/results.json
+786-O scar_excluding_RCN1 p_LRT_F	0.408	0.408209	0.000209	Y	phase1 model_blinded/results.json
+786-O scar_primary NB alpha	0.00000614	6.14421e-06	4.21e-09	Y	phase1 model_blinded/results.json
+786-O scar_primary Poisson phi	0.154	0.154491	0.000491	Y	phase1 model_blinded/results.json / STAT_VERIF sec.2
+786-O control_specificity NB alpha	0.000591	0.000591433	4.33e-07	Y	phase1 model_blinded/results.json
+786-O control_specificity Poisson phi	1.671	1.67079	0.000215	Y	phase1 model_blinded/results.json / STAT_VERIF sec.2
+786-O both_descriptive NB alpha	0.00713	0.00712894	1.06e-06	Y	phase1 model_blinded/results.json
+786-O both_descriptive Poisson phi	2.270	2.26984	0.000157	Y	phase1 model_blinded/results.json / STAT_VERIF sec.2
+786-O other_descriptive NB alpha	0.00000614	6.14421e-06	4.21e-09	Y	phase1 model_blinded/results.json
+786-O other_descriptive Poisson phi	0.732	0.731924	7.59e-05	Y	phase1 model_blinded/results.json / STAT_VERIF sec.2
+786-O mitd1_qc NB alpha	0.00000614	6.14421e-06	4.21e-09	Y	phase1 model_blinded/results.json
+786-O mitd1_qc Poisson phi	0.857	0.857392	0.000392	Y	phase1 model_blinded/results.json / STAT_VERIF sec.2
+786-O BH q control_specificity	0.184	0.183544	0.000456	Y	phase1 model_blinded/results.json
+786-O BH q both_descriptive	0.280	0.280429	0.000429	Y	phase1 model_blinded/results.json
+786-O BH q other_descriptive	0.184	0.183544	0.000456	Y	phase1 model_blinded/results.json
+786-O pooled scar rate siMITD1/M	7.54	7.54384	0.00384	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O pooled scar rate control/M	7.38	7.38376	0.00376	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O pooled control-motif rate siMITD1/M	32.31	32.3104	0.000395	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O pooled control-motif rate control/M	27.97	27.9655	0.00447	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O pooled counting scar RR	1.022	1.02168	0.00032	Y	preprint/final STATISTICAL_VERIFICATION.md sec.1
+786-O pooled counting scar CI lo	0.844	0.843609	0.000391	Y	preprint/final STATISTICAL_VERIFICATION.md sec.1
+786-O pooled counting scar CI hi	1.237	1.23734	0.000339	Y	preprint/final STATISTICAL_VERIFICATION.md sec.1
+786-O excess mean siMITD1/M	-24.77	-24.7701	0.000137	Y	phase1 model_blinded/report.md
+786-O excess mean si-control/M	-20.58	-20.5819	0.00187	Y	phase1 model_blinded/report.md (final main.tex)
+786-O excess mean si-control/M (STAT_VERIF printing)	-20.59	-20.5819	0.00813	N	preprint/final STATISTICAL_VERIFICATION.md sec.8
+786-O excess DiD/M	-4.19	-4.18827	0.00173	Y	phase1 model_blinded/report.md
+786-O P1 mycoplasma/M mate1	129.00	129	0	Y	phase1 P1_mycoplasma.json
+786-O P2 mycoplasma/M mate1	113.67	113.667	0.00333	Y	phase1 P2_mycoplasma.json
+786-O P3 mycoplasma/M mate1	98.17	98.1667	0.00333	Y	phase1 P3_mycoplasma.json
+786-O P4 mycoplasma/M mate1	98.67	98.6667	0.00333	Y	phase1 P4_mycoplasma.json
+786-O P5 mycoplasma/M mate1	95.00	95	0	Y	phase1 P5_mycoplasma.json
+786-O P6 mycoplasma/M mate1	97.33	97.3333	0.00333	Y	phase1 P6_mycoplasma.json
+786-O mycoplasma mean/M	105.3	105.306	0.00556	Y	preprint/final STATISTICAL_VERIFICATION.md sec.1
+786-O scar_cell_cycle RR	0.809	0.808615	0.000385	Y	phase1 cell_cycle_sensitivity.json
+786-O scar_cell_cycle F-CI lo	0.091	0.090582	0.000418	Y	phase1 cell_cycle_sensitivity.json
+786-O scar_cell_cycle F-CI hi	7.246	7.24624	0.000245	Y	phase1 cell_cycle_sensitivity.json
+786-O scar_cell_cycle chi2-CI lo	0.237	0.237542	0.000542	N	phase1 cell_cycle_sensitivity.json
+786-O scar_cell_cycle chi2-CI hi	2.734	2.73366	0.00034	Y	phase1 cell_cycle_sensitivity.json
+786-O scar_cell_cycle p_LRT_F	0.755	0.7554	0.0004	Y	phase1 cell_cycle_sensitivity.json
+786-O control_cell_cycle RR	0.688	0.687882	0.000118	Y	phase1 cell_cycle_sensitivity.json
+786-O control_cell_cycle F-CI lo	0.180	0.180452	0.000452	Y	phase1 cell_cycle_sensitivity.json
+786-O control_cell_cycle F-CI hi	2.723	2.72338	0.000376	Y	phase1 cell_cycle_sensitivity.json
+786-O control_cell_cycle chi2-CI lo	0.366	0.365666	0.000334	Y	phase1 cell_cycle_sensitivity.json
+786-O control_cell_cycle chi2-CI hi	1.309	1.30906	5.65e-05	Y	phase1 cell_cycle_sensitivity.json
+786-O control_cell_cycle p_LRT_F	0.318	0.31792	7.99e-05	Y	phase1 cell_cycle_sensitivity.json
+sim plain -> no_event	20000	20000	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim scar -> no_event	1078	1078	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim scar -> scar	782	782	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim scar -> both	138	138	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim scar -> other	2	2	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim control -> control	791	791	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim control -> no_event	1095	1095	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim control -> both	109	109	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim control -> other	5	5	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim other -> other	1011	1011	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim other -> no_event	888	888	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim other -> control	43	43	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim other -> both	10	10	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim other -> scar	48	48	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim chimera -> no_event	1000	1000	0	Y	phase0 sim_validation.json (recount sim_truth x sim_filtered primary)
+sim scar del 10-20 n	332	332	0	Y	phase0 sim_validation.json (recount)
+sim scar del 10-20 scar-only	164	164	0	Y	phase0 sim_validation.json (recount)
+sim scar del 20-50 n	372	372	0	Y	phase0 sim_validation.json (recount)
+sim scar del 20-50 scar-only	185	185	0	Y	phase0 sim_validation.json (recount)
+sim scar del 50-100 n	301	301	0	Y	phase0 sim_validation.json (recount)
+sim scar del 50-100 scar-only	122	122	0	Y	phase0 sim_validation.json (recount)
+sim scar del 100-300 n	467	467	0	Y	phase0 sim_validation.json (recount)
+sim scar del 100-300 scar-only	156	156	0	Y	phase0 sim_validation.json (recount)
+sim scar del 300-1001 n	528	528	0	Y	phase0 sim_validation.json (recount)
+sim scar del 300-1001 scar-only	155	155	0	Y	phase0 sim_validation.json (recount)
+sim scar-only sensitivity %	39.1	39.1	0	Y	phase0 PHASE0_REPORT
+sim control-only sensitivity %	39.6	39.55	0.05	Y	phase0 PHASE0_REPORT
+sim sensitivity ratio	0.989	0.988622	0.000378	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+sim sensitivity ratio CI lo	0.915	0.915365	0.000365	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+sim sensitivity ratio CI hi	1.068	1.06774	0.000258	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+sim misclassification difference	0.0025	0.0025	0	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+sim misclassification diff CI lo	-0.0067	-0.00674116	4.12e-05	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+sim misclassification diff CI hi	0.0117	0.0117412	4.12e-05	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+power.json mu0=3 power RR=0.1	0.000	1.24691e-09	1.25e-09	Y	phase0 power.json
+power.json mu0=3 power RR=0.3	0.000	4.81723e-06	4.82e-06	Y	phase0 power.json
+power.json mu0=3 power RR=0.5	0.000	0.000169566	0.00017	Y	phase0 power.json
+power.json mu0=5 power RR=0.1	0.607	0.606531	0.000469	Y	phase0 power.json
+power.json mu0=5 power RR=0.3	0.223	0.223131	0.000131	Y	phase0 power.json
+power.json mu0=5 power RR=0.5	0.082	0.0821466	0.000147	Y	phase0 power.json
+power.json mu0=8 power RR=0.1	0.953	0.952577	0.000423	Y	phase0 power.json
+power.json mu0=8 power RR=0.3	0.570	0.569709	0.000291	Y	phase0 power.json
+power.json mu0=8 power RR=0.5	0.238	0.238123	0.000123	Y	phase0 power.json
+power.json mu0=8 MDRR	0.19	0.19	0	Y	phase0 power.json
+power.json mu0=10 power RR=0.1	0.981	0.981012	1.18e-05	Y	phase0 power.json
+power.json mu0=10 power RR=0.3	0.647	0.647232	0.000232	Y	phase0 power.json
+power.json mu0=10 power RR=0.5	0.265	0.265031	3.13e-05	Y	phase0 power.json
+power.json mu0=10 MDRR	0.22	0.22	0	Y	phase0 power.json
+power.json mu0=15 power RR=0.1	1.000	0.99983	0.00017	Y	phase0 power.json
+power.json mu0=15 power RR=0.3	0.913	0.913414	0.000414	Y	phase0 power.json
+power.json mu0=15 power RR=0.5	0.525	0.52464	0.00036	Y	phase0 power.json
+power.json mu0=15 MDRR	0.37	0.37	0	Y	phase0 power.json
+power.json mu0=20 power RR=0.1	1.000	0.999999	1.36e-06	Y	phase0 power.json
+power.json mu0=20 power RR=0.3	0.980	0.979908	9.2e-05	Y	phase0 power.json
+power.json mu0=20 power RR=0.5	0.697	0.696776	0.000224	Y	phase0 power.json
+power.json mu0=20 MDRR	0.45	0.45	0	Y	phase0 power.json
+power.json mu0=30 power RR=0.1	1.000	1	8.31e-11	Y	phase0 power.json
+power.json mu0=30 power RR=0.3	0.999	0.998944	5.6e-05	Y	phase0 power.json
+power.json mu0=30 power RR=0.5	0.875	0.875219	0.000219	Y	phase0 power.json
+power.json mu0=30 MDRR	0.53	0.53	0	Y	phase0 power.json
+power.json mu0=50 power RR=0.1	1.000	1	0	Y	phase0 power.json
+power.json mu0=50 power RR=0.3	1.000	0.999999	1.19e-06	Y	phase0 power.json
+power.json mu0=50 power RR=0.5	0.985	0.985448	0.000448	Y	phase0 power.json
+power.json mu0=50 MDRR	0.63	0.63	0	Y	phase0 power.json
+power.json mu0=80 power RR=0.1	1.000	1	0	Y	phase0 power.json
+power.json mu0=80 power RR=0.3	1.000	1	2.72e-11	Y	phase0 power.json
+power.json mu0=80 power RR=0.5	1.000	0.999531	0.000469	Y	phase0 power.json
+power.json mu0=80 MDRR	0.70	0.7	0	Y	phase0 power.json
+power.json mu0=120 power RR=0.1	1.000	1	0	Y	phase0 power.json
+power.json mu0=120 power RR=0.3	1.000	1	0	Y	phase0 power.json
+power.json mu0=120 power RR=0.5	1.000	0.999997	2.5e-06	Y	phase0 power.json
+power.json mu0=120 MDRR	0.75	0.75	0	Y	phase0 power.json
+power.json mu0=200 power RR=0.1	1.000	1	0	Y	phase0 power.json
+power.json mu0=200 power RR=0.3	1.000	1	0	Y	phase0 power.json
+power.json mu0=200 power RR=0.5	1.000	1	2.35e-11	Y	phase0 power.json
+power.json mu0=200 MDRR	0.80	0.8	0	Y	phase0 power.json
+power.json mu0=400 power RR=0.1	1.000	1	0	Y	phase0 power.json
+power.json mu0=400 power RR=0.3	1.000	1	0	Y	phase0 power.json
+power.json mu0=400 power RR=0.5	1.000	1	0	Y	phase0 power.json
+power.json mu0=400 MDRR	0.86	0.86	0	Y	phase0 power.json
+power.json scenario0 mu0	5.0	5.00175	0.00175	Y	phase0 power.json
+power.json scenario0 power RR=0.1	0.606	0.606425	0.000425	Y	phase0 power.json
+power.json scenario1 mu0	16.0	16.0056	0.0056	Y	phase0 power.json
+power.json scenario1 MDRR	0.40	0.4	0	Y	phase0 power.json
+power.json scenario1 power RR=0.1	1.000	0.999955	4.55e-05	Y	phase0 power.json
+power.json scenario2 mu0	40.0	40.014	0.014	Y	phase0 power.json
+power.json scenario2 MDRR	0.58	0.58	0	Y	phase0 power.json
+power.json scenario2 power RR=0.1	1.000	1	5.11e-15	Y	phase0 power.json
+power.json scenario3 mu0	105.0	105.037	0.0367	Y	phase0 power.json
+power.json scenario3 MDRR	0.73	0.73	0	Y	phase0 power.json
+power.json scenario3 power RR=0.1	1.000	1	0	Y	phase0 power.json
+power.json scenario4 mu0	6.8	6.84	0.04	Y	phase0 power.json
+power.json scenario4 MDRR	0.12	0.12	0	Y	phase0 power.json
+power.json scenario4 power RR=0.1	0.850	0.849737	0.000263	Y	phase0 power.json
+power.json scenario5 mu0	11.6	11.6064	0.0064	Y	phase0 power.json
+power.json scenario5 MDRR	0.26	0.26	0	Y	phase0 power.json
+power.json scenario5 power RR=0.1	0.993	0.993232	0.000232	Y	phase0 power.json
+786-O MDRR F alpha=0	0.673	0.672634	0.000366	Y	preprint/final main.tex (0.67/0.673)
+786-O MDRR F alpha=0 (4dp)	0.6726	0.672634	3.39e-05	Y	preprint/final STATISTICAL_VERIFICATION.md sec.5
+786-O MDRR chi2 alpha=0	0.74	0.742037	0.00204	Y	preprint/final main.tex
+786-O MDRR chi2 alpha=0 (3dp)	0.742	0.742037	3.73e-05	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O MDRR F alpha=0.005	0.635	0.634821	0.000179	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O MDRR F alpha=0.005 (main.tex 2dp)	0.64	0.634821	0.00518	N	preprint/final main.tex
+786-O MDRR F alpha=0.02	0.552	0.552382	0.000382	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O MDRR F alpha=0.02 (main.tex 2dp)	0.55	0.552382	0.00238	Y	preprint/final main.tex
+786-O MDRR F alpha=0.05	0.449	0.449229	0.000229	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O MDRR F alpha=0.05 (main.tex 2dp)	0.45	0.449229	0.000771	Y	preprint/final main.tex
+786-O realised F log-width	0.561	0.56087	0.00013	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+786-O Wald-F log-width	0.543	0.542592	0.000408	Y	preprint/final MANUSCRIPT_NUMBER_CHECKS
+dilution T24 rho(b=0/M)	0.375	0.375115	0.000115	Y	preprint/math-formal PROOF_VERIFICATION (task brief)
+dilution T24 rho(b=5/M)	0.307	0.307335	0.000335	Y	preprint/math-formal PROOF_VERIFICATION (task brief)
+dilution T24 rho(b=10/M)	0.223	0.223063	6.29e-05	Y	preprint/math-formal PROOF_VERIFICATION (task brief)
+dilution T24 rho(b=15/M)	0.115	0.115444	0.000444	Y	preprint/math-formal PROOF_VERIFICATION (task brief)
+dilution T24 rho(b=15/M) (final main.tex printing)	0.116	0.115444	0.000556	N	preprint/final main.tex rem:mixture-numerics
+buried bound f=0.75	0.696	0.695879	0.000121	Y	preprint/final main.tex (uses rounded 1-L=0.228)
+buried bound f=0.5	0.544	0.543818	0.000182	Y	preprint/final main.tex (uses rounded 1-L=0.228)
+buried bound f=0.25	0.088	0.0876356	0.000364	Y	preprint/final main.tex (uses rounded 1-L=0.228)
+buried bound f=0.25 (PROOF_VERIF printing)	0.087	0.0876356	0.000636	N	preprint/math-formal PROOF_VERIFICATION
+buried 1-L	0.228	0.228091	9.11e-05	Y	preprint/final main.tex
+hiding intercept/M	0.16	0.160081	8.08e-05	Y	preprint/final main.tex eq:hide
+hiding slope/M per f	3.69	3.69188	0.00188	Y	preprint/final main.tex eq:hide
+hiding required b1-b0 f=0.25 /M	1.08	1.08305	0.00305	Y	preprint/final main.tex
+hiding required b1-b0 f=0.5 /M	2.01	2.00602	0.00398	Y	preprint/final main.tex
+hiding required b1-b0 f=0.75 /M	2.93	2.92899	0.00101	Y	preprint/final main.tex
+hiding required b1-b0 f=1.0 /M	3.85	3.85196	0.00196	Y	preprint/final main.tex
+786-O control-motif rise/M	4.34	4.34487	0.00487	Y	preprint/final main.tex
+proportional-tracking b0 threshold/M	5.88	5.87758	0.00242	Y	preprint/final main.tex
+proportional-tracking f max	0.20	0.203985	0.00399	Y	preprint/final main.tex
+ratio of RRs 786-O	0.88	0.884275	0.00428	Y	preprint/final main.tex
+ratio of RRs T24	0.42	0.422965	0.00297	Y	preprint/final main.tex
+CP plain 0/20000 one-sided 95% upper/M	149.8	149.775	0.0246	Y	preprint/final main.tex prop:fpr
+CP plain 0/20000 two-sided 95% upper/M	184.4	184.427	0.027	Y	preprint/final main.tex prop:fpr
+CP chimera 0/1000 one-sided 95% upper/M	2991	2991.25	0.25	Y	preprint/final main.tex prop:fpr
+CP chimera 0/1000 two-sided 95% upper/M	3682	3682.08	0.0839	Y	preprint/final main.tex prop:fpr

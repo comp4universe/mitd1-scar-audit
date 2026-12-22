@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or data package, please cite it as below."
+title: "MITD1 mRNA-scar study: preregistered blinded reanalysis of Claude Conjecture #322 (reproducibility package)"
+authors:
+  - family-names: "Liu"
+    given-names: "Yang"
+    affiliation: "Taikejia Tech, Shenzhen, China"
+    email: "liu40acad@gmail.com"
+version: "0.1.0"
+date-released: "2026-12-22"
+abstract: >-
+  Independent detector, T24 replication (SRP278535) and preregistered
+  blinded 786-O test (GSE214635/SRP400698) of motif-specific mRNA
+  deletions ("scars") and MITD1 dependence, with data manifest, frozen
+  code, independent statistical rerun, and end-to-end spot-check.
+keywords:
+  - MITD1
+  - mRNA deletion
+  - ESCRT
+  - preregistration
+  - blinded reanalysis
+  - negative result
+license: "MIT"

@@ -1,0 +1,10 @@
+347 comparisons, 339 match within rounding, 8 mismatch
+  MISMATCH T24 widened scar CI hi alpha=0.05 (STAT_VERIF printing): reported 0.640 rerun 0.639269 diff 0.000731 [preprint/final STATISTICAL_VERIFICATION.md sec.6]
+  MISMATCH 786-O scar_unique_sites chi2-CI lo: reported 0.740 rerun 0.739471 diff 0.000529 [phase1 model_blinded/results.json]
+  MISMATCH 786-O control_unique_sites F-CI lo: reported 0.676 rerun 0.676612 diff 0.000612 [phase1 model_blinded/results.json]
+  MISMATCH 786-O excess mean si-control/M (STAT_VERIF printing): reported -20.59 rerun -20.5819 diff 0.00813 [preprint/final STATISTICAL_VERIFICATION.md sec.8]
+  MISMATCH 786-O scar_cell_cycle chi2-CI lo: reported 0.237 rerun 0.237542 diff 0.000542 [phase1 cell_cycle_sensitivity.json]
+  MISMATCH 786-O MDRR F alpha=0.005 (main.tex 2dp): reported 0.64 rerun 0.634821 diff 0.00518 [preprint/final main.tex]
+  MISMATCH dilution T24 rho(b=15/M) (final main.tex printing): reported 0.116 rerun 0.115444 diff 0.000556 [preprint/final main.tex rem:mixture-numerics]
+  MISMATCH buried bound f=0.25 (PROOF_VERIF printing): reported 0.087 rerun 0.0876356 diff 0.000636 [preprint/math-formal PROOF_VERIFICATION]
+786-O primary RR 1.0217 F-CI [0.7719089045694446, 1.35253623348025] chi2-CI [0.8435125240513202, 1.2376612331589705] p_F 0.8370 verdict REFUTED
