@@ -2,9 +2,13 @@
 
 Preregistered, blinded reanalysis of Claude Conjecture #322 (MITD1 motif-
 specific mRNA deletions): T24 replication (SRP278535, Phase 0) and 786-O
-refutation/boundary condition (GSE214635/SRP400698, Phase 1). Computational
-reanalysis of public data; no grant funding. Phase 2 cattle/hen is a
-separate pending stratum, not in this package.
+refutation/boundary condition (GSE214635/SRP400698, Phase 1), plus
+Phase 2 cattle/hen genetic-association reanalysis conditioning on MRPL30:
+INCONCLUSIVE in both species (cattle scar RR/copy 0.977 [0.716, 1.335];
+hens RR/dosage 1.12 [0.69, 1.80]; neither association reproduced at
+feasible public-data depth, MRPL30 conditioning moot, not a refutation of
+the genetic claims — RNA-called genotypes too sparse). Computational
+reanalysis of public data; no grant funding.
 
 ## Directory map
 - `REPRODUCIBILITY_REPORT.md` — verdict first: REPRODUCED WITH FLAGS
@@ -14,7 +18,9 @@ separate pending stratum, not in this package.
 - `rerun/` — independent statistical rerun (fresh code) + spot-check
 - `results/` — evaluation/ablation and statistical summaries
 - `figures/` — exact manuscript data figures
-- `CITATION.cff`, `LICENSE` — drafts/placeholder, Ji decision pending
+- `phase2/` — cattle/hen reports, code and summary results (per-event
+  tables, FASTQ/SAM and reference data excluded; blinding key excluded)
+- `CITATION.cff`, `LICENSE` (MIT)
 
 ## Data (not redistributed here; public accessions)
 - T24: SRP278535, runs SRR12504978–SRR12504982, first 3M pairs/sample

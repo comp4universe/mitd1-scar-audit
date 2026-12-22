@@ -1,0 +1,6 @@
+study	prjna	runs_total	rna_runs	samples	runs_per_sample	instrument	layout	selection	read_len_bp	pairs_per_sample_median_M	pairs_per_sample_range_M	fastq_total_GB	bytes_per_pair_median	study_title
+SRP726461	PRJNA1511643	731	731	203	3-4	Illumina NovaSeq X	PAIRED	cDNA	151	51.08	48.3-67.6	1466.3	138	The maternal blood transcriptomereflects molecular signatures associated with large offspring syndrome and other adverse pregnancy outcomes in cattle
+SRP659851	PRJNA1397547	40	40	40	1-1	Illumina NovaSeq 6000	PAIRED	RANDOM	150	24.08	21.6-24.2	214.9	219	Bos taurus Raw sequence reads
+SRP683619	PRJNA1433689	80	40	40	1-1	Illumina NovaSeq 6000	PAIRED	cDNA	150	21.93	19.8-27.8	128.2	145	Integrative microbiome and transcriptome analyses identify parity-associated alterations in rectal fecal microbiota and peripheral immune transcriptional signatures in dairy cows
+SRP744228	PRJNA1542329	31	31	31	1-1	Illumina NovaSeq X Plus	PAIRED	PolyA	151	20.85	18.1-25.8	43.3	66	Effects of hesperidin supplementation in periparturient dairy cows on serum biochemical indices, whole blood transcriptome and microbial composition of newborn calves
+SRP694078	PRJNA1431336	16	16	16	1-1	Illumina NovaSeq 6000	PAIRED	cDNA	151	23.09	22.4-26.8	53.9	142	Whole blood transcriptome analysis of multiparous Holstein cows supplemented with naringin during the transition period

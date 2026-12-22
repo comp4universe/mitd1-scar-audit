@@ -6,13 +6,15 @@ authors:
     given-names: "Yang"
     affiliation: "Taikejia Tech, Shenzhen, China"
     email: "liu40acad@gmail.com"
-version: "0.1.0"
+version: "0.2.0"
 date-released: "2026-12-22"
 abstract: >-
   Independent detector, T24 replication (SRP278535) and preregistered
   blinded 786-O test (GSE214635/SRP400698) of motif-specific mRNA
   deletions ("scars") and MITD1 dependence, with data manifest, frozen
-  code, independent statistical rerun, and end-to-end spot-check.
+  code, independent statistical rerun, and end-to-end spot-check, plus
+  Phase 2 cattle/hen MRPL30-conditioning reanalysis (inconclusive in
+  both species).
 keywords:
   - MITD1
   - mRNA deletion
